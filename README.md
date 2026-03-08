@@ -74,13 +74,6 @@ python main.py --demo-only
 
 ---
 
-## Using Real Data
-
-Replace `data_generator.py` with your actual data loader.
-Your DataFrame must include the columns listed in `preprocessing.py`
-under `NUMERIC_FEATURES` and `CATEGORICAL_FEATURES`,
-plus a `disease_risk` target column (0 = low, 1 = high).
-
 ```python
 import pandas as pd
 from preprocessing import preprocess
