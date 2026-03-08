@@ -111,3 +111,4 @@ patient = {
 result = predict_patient(patient, pipeline, model_name="Random Forest")
 print_risk_report(result, patient_id="PT-001")
 ```
+# EHR-Prediction
